@@ -21,7 +21,7 @@
 :root{
   --grafito:#1e1a17; --arena:#efe8dd; --arena-clara:#f7f2ea; --piedra:#cfc4b4;
   --gris:#5e554c; --humo:#8a7f74; --terracota:#b9512c; --terracota-p:#9a4322;
-  --ocre:#d4a04a; --salvia:#7d8b74; --pizarra:#3e4c59;
+  --ocre:#d4a04a; --salvia:#7d8b74; --works-texto:#52584a; --pizarra:#3e4c59;
   --display:"Schibsted Grotesk",Arial,sans-serif; --mono:"IBM Plex Mono",Consolas,monospace;
 }
 *{box-sizing:border-box}
@@ -76,6 +76,7 @@ section{padding:96px 0}
 .svc .etapa{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
 .svc img{height:30px;width:auto;object-fit:contain;object-position:left}
 .svc .pregunta{font-size:17px;color:var(--gris);font-style:italic}
+.svc li b{font-weight:700;color:var(--works-texto)}
 .svc ul{margin:4px 0 0;padding-left:18px;color:var(--gris);font-size:16px;display:flex;flex-direction:column;gap:4px}
 @media (max-width:1000px){.servicios{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.servicios{grid-template-columns:1fr}}
@@ -261,7 +262,7 @@ html.js .ficha.visible .g-val{stroke-dashoffset:calc(100 - var(--v))}
           <img src="/img/northik-works.svg" alt="Northik Works" width="200" height="30">
           <h3>Nadie se queda sin respuesta</h3>
           <p class="pregunta">¿Se te quedan mensajes sin contestar cuando no alcanzas?</p>
-          <ul><li>Procesos: atención, agenda y seguimiento en automático</li><li>Eventos: invitados, boletas y cortesías sin hojas sueltas</li><li>Agentes IA: un equipo digital para el trabajo repetitivo</li></ul>
+          <ul><li><b>Procesos:</b> atención, agenda y seguimiento en automático</li><li><b>Eventos:</b> invitados, boletas y cortesías sin hojas sueltas</li><li><b>Agentes IA:</b> un equipo digital para el trabajo repetitivo</li></ul>
         </article>
       </div>
     </div>
