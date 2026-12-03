@@ -44,7 +44,7 @@ export const CONFIG = {
   conservacionMeses: 24,
 
   whatsapp:
-    'https://wa.me/573054670254?text=Hola%2C%20quiero%20agendar%20la%20llamada%20de%2020%20minutos',
+    'https://wa.me/573052265483?text=Hola%2C%20quiero%20agendar%20la%20llamada%20de%2020%20minutos',
 };
 
 export const OBJETIVOS = [
