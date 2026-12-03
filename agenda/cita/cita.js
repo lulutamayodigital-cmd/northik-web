@@ -4,7 +4,7 @@
 import { crearSelector } from "../selector.js";
 
 const $ = (id) => document.getElementById(id);
-const WHATSAPP = "https://wa.me/573054670254?text=Hola%2C%20quiero%20cambiar%20o%20cancelar%20mi%20llamada%20con%20Northik%20AI";
+const WHATSAPP = "https://wa.me/573052265483?text=Hola%2C%20quiero%20cambiar%20o%20cancelar%20mi%20llamada%20con%20Northik%20AI";
 const MSG_CARGA = "No pudimos cargar tu cita. Intenta de nuevo o escríbenos por WhatsApp.";
 const MSG_GUARDAR = "No pudimos guardar el cambio. Intenta de nuevo o escríbenos por WhatsApp.";
 const VISTAS = ["v-cargando", "v-cita", "v-cambiar", "v-listo", "v-aviso"];

@@ -21,7 +21,7 @@ import { PAISES } from "../agenda/paises.js";
 // las horas ocupadas se revisan en todos.
 const calendarios = (env) => String(env.AGENDA_CALENDARIOS || "primary").split(",").map((c) => c.trim()).filter(Boolean);
 const calendarioCitas = (env) => calendarios(env)[0];
-const WHATSAPP_PREGUNTAS = "https://wa.me/573054670254";
+const WHATSAPP_PREGUNTAS = "https://wa.me/573052265483";
 
 const MSG_OCUPADA = "Esa hora se acaba de ocupar. Elige otra.";
 const MSG_ERROR = "No pudimos agendar la llamada. Intenta de nuevo o escríbenos por WhatsApp.";
