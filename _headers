@@ -8,3 +8,12 @@
 
 /fuentes/*
   Cache-Control: public, max-age=31536000, immutable
+
+# Guía OFICINA: solo se llega por el enlace de ManyChat (northik.ai/guia-oficina).
+/guias/oficina-kora.pdf
+  X-Robots-Tag: noindex, nofollow
+  Content-Disposition: inline; filename="oficina-kora.pdf"
+  Cache-Control: public, max-age=300
+
+/guia-oficina
+  X-Robots-Tag: noindex, nofollow
