@@ -17,3 +17,12 @@
 
 /guia-oficina
   X-Robots-Tag: noindex, nofollow
+
+# Guía ASISTENTE: solo se llega por el enlace northik.ai/guia-asistente.
+/guias/asistente.pdf
+  X-Robots-Tag: noindex, nofollow
+  Content-Disposition: inline; filename="asistente.pdf"
+  Cache-Control: public, max-age=300
+
+/guia-asistente
+  X-Robots-Tag: noindex, nofollow
