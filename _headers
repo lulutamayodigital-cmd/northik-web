@@ -26,3 +26,12 @@
 
 /guia-asistente
   X-Robots-Tag: noindex, nofollow
+
+# Guía INFORME: solo se llega por el enlace northik.ai/guia-informe.
+/guias/informe.pdf
+  X-Robots-Tag: noindex, nofollow
+  Content-Disposition: inline; filename="informe.pdf"
+  Cache-Control: public, max-age=300
+
+/guia-informe
+  X-Robots-Tag: noindex, nofollow
