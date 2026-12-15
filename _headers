@@ -35,3 +35,12 @@
 
 /guia-informe
   X-Robots-Tag: noindex, nofollow
+
+# Guía REEL: solo se llega por el enlace northik.ai/guia-reel.
+/guias/reel.pdf
+  X-Robots-Tag: noindex, nofollow
+  Content-Disposition: inline; filename="reel.pdf"
+  Cache-Control: public, max-age=300
+
+/guia-reel
+  X-Robots-Tag: noindex, nofollow
