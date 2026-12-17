@@ -30,7 +30,12 @@ export const CONFIG = {
   // Días sin citas propios (vacaciones, viajes…), además de los festivos. Formato 'AAAA-MM-DD'.
   // Ejemplo: diasSinCitas: ['2026-12-24', '2026-12-31'],
   // 2026-11-30: compromiso a la hora de la agenda (25 nov).
-  diasSinCitas: ['2026-11-30', '2026-12-07', '2026-12-24', '2026-12-30', '2026-12-31'],
+  // 2026-12-17: Lulu deja en diciembre solo lun 21 y lun 28 a las 3:00 p. m.; se retoma el 4 ene.
+  diasSinCitas: ['2026-11-30', '2026-12-07', '2026-12-22', '2026-12-23', '2026-12-24', '2026-12-29',
+    '2026-12-30', '2026-12-31', '2027-01-02', '2027-01-03'],
+
+  // Horas sueltas sin citas, en hora local. Formato 'AAAA-MM-DD HH:MM' (la hora de inicio de la cita).
+  horasSinCitas: ['2026-12-21 15:30', '2026-12-28 15:30'],
 
   // Hoja privada en el Drive de la cuenta de Google conectada (su ID va en AGENDA_SHEET_ID, wrangler.jsonc).
   hoja: {
