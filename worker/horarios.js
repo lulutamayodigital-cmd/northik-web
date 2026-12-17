@@ -46,6 +46,7 @@ export function citasPosibles(config, ahora = new Date()) {
         const inicio = localAInstante(fechaIso, h, config.zonaHoraria);
         const final = new Date(inicio.getTime() + config.duracionMin * 60000);
         if (inicio.getTime() < desde || inicio.getTime() > hasta) continue;
+        if ((config.horasSinCitas || []).includes(`${fechaIso} ${h}`)) continue;
         citas.push({ fecha: fechaIso, hora: h, inicio, fin: final });
       }
     }
