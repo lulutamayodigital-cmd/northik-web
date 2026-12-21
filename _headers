@@ -44,3 +44,12 @@
 
 /guia-reel
   X-Robots-Tag: noindex, nofollow
+
+# Guía GEMELO: solo se llega por el enlace northik.ai/guia-gemelo.
+/guias/gemelo.pdf
+  X-Robots-Tag: noindex, nofollow
+  Content-Disposition: inline; filename="gemelo.pdf"
+  Cache-Control: public, max-age=300
+
+/guia-gemelo
+  X-Robots-Tag: noindex, nofollow
